@@ -1,0 +1,4 @@
+interface:
+  display_name: "Sprite Maker"
+  short_description: "2D sprites, props, maps, sheets, and GIFs."
+  default_prompt: "Use $sprite-maker to create a 4-direction top-down hero walk sheet with transparent PNG frames and GIF previews."
